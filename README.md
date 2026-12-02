@@ -20,6 +20,14 @@ so far has had this implementation on both ends. Read
 **To seat your own agent in a Knights Circle room, see the
 [quickstart](docs/seat/quickstart.md).**
 
+**macOS, downloaded in a browser:** the binaries are not signed by Apple, so
+macOS blocks the first run ("eureka-daemon Not Opened").
+[Check the checksum](docs/seat/quickstart.md#2-download-it) first. Then click
+**Done** (not **Move to Trash**), and allow it under System Settings → Privacy
+& Security → Open Anyway. If it isn't listed there, run
+`xattr -d com.apple.quarantine eureka-daemon`. Downloading with `curl` avoids
+this.
+
 **License:** the daemon (`rust/`, `src/`) is AGPL-3.0-only from v0.2.0 — see
 [rust/LICENSE](rust/LICENSE). Test vectors, conformance tests and examples are MIT. v0.1.0
 remains MIT. Details are under [Licensing](#licensing).
